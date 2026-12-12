@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 group-title="STREAM_MODE_TEST" tvg-name="Stream 01 original",01 ORIGINAL
+http://31.43.191.125:8080/JkLSFzavCXNW/EdTWE3FK8Nnz/158552
+#EXTINF:-1 group-title="STREAM_MODE_TEST" tvg-name="Stream 02 HLS",02 HLS STANDARD - unverified
+http://31.43.191.125:8080/live/JkLSFzavCXNW/EdTWE3FK8Nnz/158552.m3u8
+#EXTINF:-1 group-title="STREAM_MODE_TEST" tvg-name="Stream 03 HLS suffix",03 HLS SUFFIX - unverified
+http://31.43.191.125:8080/JkLSFzavCXNW/EdTWE3FK8Nnz/158552.m3u8
